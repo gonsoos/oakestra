@@ -9,6 +9,7 @@ Example under *sla.json*
   - **application_name** : Name of the application
   - **application_namespace** : (Optional) : Namespace of the application
   - **application_desc** : Description of the application
+  - **extra** : (Optional) Metadata for addons per application, keyed by addon name. Each value must be an object; Oakestra does not validate its contents, whose structure is defined by each addon. *Example*: `"extra": { "io.oakestra.autoscaler": { ... } }`
   - **microservices** : List of microservices this application needs
     - **microserviceID** : ID of a microservice; automatically generated (UUID)
     - **microservice_name** : Name of the microservice; used for addressing

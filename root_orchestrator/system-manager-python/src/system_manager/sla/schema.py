@@ -12,6 +12,11 @@ sla_schema = {
                     "application_name": {"type": "string", "pattern": "^[a-zA-Z0-9]{1,32}$"},
                     "application_namespace": {"type": "string", "pattern": "^[a-zA-Z0-9]{1,32}$"},
                     "application_desc": {"type": "string"},
+                    # Addon metadata for the whole application, keyed by addon name
+                    "extra": {
+                        "type": "object",
+                        "additionalProperties": {"type": "object"},
+                    },
                     "microservices": {
                         "type": "array",
                         "items": {

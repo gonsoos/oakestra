@@ -157,6 +157,11 @@ sla_schema = {
                                         ],
                                     },
                                 },
+                                # Addon metadata, keyed by addon name
+                                "extra": {
+                                    "type": "object",
+                                    "additionalProperties": {"type": "object"},
+                                },
                             },
                             "required": [
                                 "microservice_name",

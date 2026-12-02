@@ -60,6 +60,7 @@ Example under *sla.json*
           - **threshold** : For "latency" maximum latency of the connection in [ms]; for "bandwidth" minimum bandwidth in [kbit/s]
           - **rigidness** : Rigidness of constraint; see definition in constraint.
           - **convergence_time** : Time the orchestration framework has to find the optimal solution, before the [**rigidness**] of the constraint gets measured. In [s], default 300 (5 min)
+    - **extra** : Free-form metadata for addons, keyed by addon name. Oakestra does not interpret or validate the content; its structure is defined by each addon. *Example*: `"extra": { "io.oakestra.autoscaler": { ... } }`
           
 ### Example: GPU model serving
 
